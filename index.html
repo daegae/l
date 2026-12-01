@@ -61,6 +61,12 @@ blockquote {
     text-decoration: underline wavy #000000 1px;
     font-weight: bold;
 }
+.box-ico {
+    font-size: 300%;
+}
+.box-ico-container {
+    text-align: center;
+}
 .page-footer {
     background: #ffffff;
 }
@@ -74,17 +80,19 @@ blockquote {
 .art-url {
     text-decoration: underline dotted #777 1px;
 }
-/* demos */
-@keyframes demo1 {
-    0% { transform: rotateZ(0deg); }
-    25% { transform: rotateZ(7deg); }
-    50% { transform: rotateZ(0deg); }
-    75% { transform: rotateZ(-7deg); }
-    100% { transform: rotateZ(0deg); }
-}
-.box-demo2 {
+.box-good-night {
     background-color: #ffffff;
     background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffb6c1' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+.box-wow-trump {
+    background: radial-gradient(circle, #ffffff, #c0c0c0);
+}
+.box-wow-trump > .box-ico-container > .box-ico::after {
+    content: '\01f1fa\01f1f8';
+}
+.box-wow-china {
+    background-color: #ffffff;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='152' height='152' viewBox='0 0 152 152'%3E%3Cg fill-rule='evenodd'%3E%3Cg id='temple' fill='%23f0c0a0' fill-opacity='0.4'%3E%3Cpath d='M152 150v2H0v-2h28v-8H8v-20H0v-2h8V80h42v20h20v42H30v8h90v-8H80v-42h20V80h42v40h8V30h-8v40h-42V50H80V8h40V0h2v8h20v20h8V0h2v150zm-2 0v-28h-8v20h-20v8h28zM82 30v18h18V30H82zm20 18h20v20h18V30h-20V10H82v18h20v20zm0 2v18h18V50h-18zm20-22h18V10h-18v18zm-54 92v-18H50v18h18zm-20-18H28V82H10v38h20v20h38v-18H48v-20zm0-2V82H30v18h18zm-20 22H10v18h18v-18zm54 0v18h38v-20h20V82h-18v20h-20v20H82zm18-20H82v18h18v-18zm2-2h18V82h-18v18zm20 40v-18h18v18h-18zM30 0h-2v8H8v20H0v2h8v40h42V50h20V8H30V0zm20 48h18V30H50v18zm18-20H48v20H28v20H10V30h20V10h38v18zM30 50h18v18H30V50zm-2-40H10v18h18V10z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
 }
 -->
         </style>
@@ -101,12 +109,42 @@ blockquote {
     </div>
 </nav>
 
-<!-- --> <div class="box box-demo2"><div class="box-date"> 26. 12. 1 </div>
+<!-- --> <div class="box box-wow-china"><div class="box-date"> 26. 12. 2 </div>
+<p>
+    안녕하세요? 다음과 같은 일이 중일 관계가 개선될 징조이라는 소문이 났을 수도 있지만 그분이 떠나시는 건 임기 만료 때문이니까, 아마 중일 관계와는 무관할 거예요. 
+</p>
+<p class="art-title">
+    薛剣・大阪総領事が<em class="bd-dark">任期満了で</em>帰国 高市首相答弁への「首斬る」投稿で物議 
+</p>
+<p><a class="art-url" href="https://www.sankei.com/article/20261130-K5CRG7T35NLDZLM3ZWFJS5QTX4/" target="_blank" rel="noopener noreferrer">
+    https://www.sankei.com/article/20261130-K5CRG7T35NLDZLM3ZWFJS5QTX4/ 
+</a></p>
+<p>
+    그런데 어제 닌 보도에 따르면, 중국요리가 UNESCO 무형 유산으로 등록된다네요. 
+</p>
+<p class="art-title">
+    Chinese cuisine becomes a UNESCO heritage: recognized flavors, traditions, and millennial culture 
+</p>
+<p><a class="art-url" href="https://jen.jiji.com/partners/adnkronos/20261201KRONOS-202612121752943267_eng/" target="_blank" rel="noopener noreferrer">
+    https://jen.jiji.com/partners/adnkronos/20261201KRONOS-202612121752943267_eng/ 
+</a></p>
+<p>
+    제가 전에 업무 마트서 산 姜葱酱은 중국 광동에서 일반적인 조미료이랍니다. 
+</p>
+<p class="art-title">
+    姜葱酱 (百度百科) 
+</p>
+<p><a class="art-url" href="https://baike.baidu.com/item/%E5%A7%9C%E8%91%B1%E9%85%B1/17149247#7" target="_blank" rel="noopener noreferrer">
+    https://baike.baidu.com/item/%E5%A7%9C%E8%91%B1%E9%85%B1/17149247#7 
+</a></p>
+<!-- --> </div>
+
+<!-- --> <div class="box box-good-night"><div class="box-date"> 26. 12. 1 </div>
 <p>
     오늘은 정오경에 시청에 도착했는데요, 역시 생활보호비 수수 땐 오후 1시 반 이후에 가야 한다니까 좀 다른 곳에서 시간을 보내고 있었습니다. 다만 우선 생활보호 증명서만 받을 수 있을지도 모른다고 해서 다시 생활보호부에 가 보니 담당자 분을 만날 수 있었으니까, 생활보호비나 휴대폰에 관한 수속을 학거나 생활보호 증명서를 받은 후 그걸 가지고 국민년금부에 가서 국민년금 보험료 면제 신청을 했습니다. 생활보호 증명서는 그 수속 때 회수 받았습니다. 오후 1시 반에 다시 생활보호부에 갔는데요 담당자(case worker) 분으로부터 수급 카드라는 일을 받았으니까, 그걸 가지고 사람들이 많이 있는 곳에 가고 표를 받았습니다. 생활보호비는 처음번만 현금으로 지급되고 다음번부터 은행에 돈이 내리는데요, 노숙자 분들 등 아마 은행 계좌가 없는 분은 그후에도 현금로 받을 수 있는 것 같았습니다. 저는 표와 인감을 내고 잠시 기다린 후에 생활보호비를 받았어요. 그 다음에 다시 담당자 분을 만나고 상담실 내서 휴대폰 회사 사원과 전화로 이야기하고, 처음 비용를 내기 위한 번호를 받았습니다. 그 번호로 오늘 편의점에서 (아마 제가 선택한 가장 싼 휴대폰의 비용을) 지불했으니까, 아마 일간에 휴대폰이 도착할 것입니다. 휴대폰이 도착되면 전화번호를 전하기 위해 다시 시청을 방문하겠어요. 오늘은 너무 피로했어요. 저는 이런 식으로 free money를 받을 수 있었는데요. 만약 이런 걸 모르고 자살하려고 하시는 분이 있었다면 큰 문제이군요. 오늘은 잘 쉬겠습니다. 안녕히 주무세요, 한국인이시고 아마존 KIX3에서 일을 하신 적이 있으시는 Lee씨, 제가 사랑하는 유일하신 분. 
 </p>
 <!-- --> </div>
-<!-- --> <div class="box" style="animation: 3s linear demo1;"><div class="box-date"> 26. 12. 1 </div>
+<!-- --> <div class="box" style="transform: rotateZ(-1deg);"><div class="box-date"> 26. 12. 1 </div>
 <p>
     오늘은 너무 피로했으니까 오후 5시까지 휴식하고, 저녁 인사를 하겠습니다. 
 </p>
