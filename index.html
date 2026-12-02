@@ -11,9 +11,14 @@
         <link rel="stylesheet" href="./css/chota.min.css">
         <style>
 <!--
-body {
-    background-color: #c0c0c0;
-    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23f0ae21' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+h1::before {
+    display: block;
+    content: 'I love Miss Lee, a Korean girl who has worked at KIX3, only.';
+    font-size: 77%;
+    font-weight: bold;
+}
+hr {
+    border: 1px dotted black;
 }
 a {
     word-break: break-word;
@@ -34,6 +39,12 @@ ul li:nth-of-type(odd)::marker {
 }
 ul li:nth-of-type(even)::marker {
     content: '\01f34f';
+}
+/* old stuff */
+.section-old {
+    padding-top: 64px;
+    background-color: #c0c0c0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23f0ae21' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
 }
 .box {
     position: relative;
@@ -106,10 +117,21 @@ ul li:nth-of-type(even)::marker {
 
     <body>
 <!-- lang: ko -->
+<section>
+<!-- -->
 
+<h1>
+    2026. 12. 2 
+</h1>
 <p>
-    ? 
+    오늘은 먹방에 준비가 필요하니까 좀 늦게 점심 식사를 시작하기로 합니다. 
 </p>
+<hr/>
+
+<!-- -->
+</section>
+
+<section class="section-old">
 <nav class="nav"><div class="nav-left">
 <a class="brand" href="index.html" style="text-shadow: 3px 3px 7px rgba(0, 0, 0, 0.7);"> 미야지마의 blog </a>
 </div></nav>
@@ -669,10 +691,11 @@ A political branch of Japan's ruling Liberal Democratic Party (LDP), headed by P
     <img alt="hogo" loading="lazy" src="img/hogo003.jpg" />
 </figure>
 <!-- --> </div>
+</section>
 
         <footer class="page-footer">
             <p class="text-center">
-                &#x1fab6; this blog is created with 
+                &#x1fab6; created with 
 <a href="https://jenil.github.io/chota/" target="_blank" rel="noopener noreferrer">
 chota CSS framework. 
 </a>
