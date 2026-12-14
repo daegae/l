@@ -61,6 +61,28 @@ blockquote {
         2026. 12. 14 
     </h1>
 <p>
+    그런데 여기에 있는 비둘기들은 CSS라는 일을 사용해 추가된 일이랍니다. 제가 누군가의 지시에 따라 손으로 추가하고 있는 것이 아니요. 다음에 뭔가 숫자를 입력한 후 '클릭 미'를 클릭해 보세요. 
+</p>
+<input id="dove-number" type="number" value="10" min="1" max="99" />
+<button class="button primary outline" onclick="generateDoves();"> 클릭 미(click me) </button>
+<div id="dove-target"></div>
+<script>
+function generateDoves() {
+    const raw_value = document.getElementById('dove-number').value;
+    var html = '';
+
+    if (!parseInt(raw_value, 10)) {
+        alert('숫자를 입력해 주세요.');
+        return;
+    }
+    for (var i = 0; i < parseInt(raw_value, 10); i++) {
+        html += '<p>비둘기가&nbsp;' + (i + 1) + '마리~</p>';
+    }
+    document.getElementById('dove-target').innerHTML = html;
+}
+</script>
+<hr/>
+<p>
     지금 생활보호부로부터 전화가 왔고, '냉장고 구매에 대한 신청은 허가되었으니 이제 그걸 사고 영수증의 copy를 제출해 주세요' 이같은 알림을 받았습니다. 저는 이미 냉장고를 샀지만, 다음에 시청에 갈 때 영수증의 copy를 제출하기로 해요. 
 </p>
 <p>
