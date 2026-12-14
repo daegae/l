@@ -61,6 +61,20 @@ blockquote {
         2026. 12. 14 
     </h1>
 <p>
+    CSS란 이 페이지( daegae.github.io/l ) 내에 있는 다음과 같은 일이랍니다. 다음은 '한 경우를 제외하면서 전 paragraph에 01f54a-fe0f로 표현되는 문자를 추가하라'는 코드인데, 01f54a-fe0f는 비둘기 emoji를 표하는 UTF-8 속의 코드입니다. 
+</p>
+<pre>
+p:not(.art-title)::after {
+    content: '\01f54a \fe0f';
+}
+</pre>
+<p class="art-title">
+    Dove Emoji: Meaning &amp; Usage 
+</p>
+<p><a class="art-url" href="https://emojiterra.com/dove/" target="_blank" rel="noopener noreferrer">
+    https://emojiterra.com/dove/ 
+</a></p>
+<p>
     그런데 여기에 있는 비둘기들은 CSS라는 일을 사용해 추가된 일이랍니다. 제가 누군가의 지시에 따라 손으로 추가하고 있는 것이 아니요. 다음에 뭔가 숫자를 입력한 후 '클릭 미'를 클릭해 보세요. 
 </p>
 <input id="dove-number" type="number" value="10" min="1" max="99" />
